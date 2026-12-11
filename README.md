@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**codewithayesha-14/codewithayesha-14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ayesha! 👋
 
-Here are some ideas to get you started:
+### Software Engineering Student | Aspiring Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm learning software development and building practical projects.
+
+### 💻 My Skills
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+### 🚀 My Projects
+
+*Weather App*
+
+A weather application featuring:
+- City search
+- Current weather
+- Five-day forecast
+- Temperature conversion
+
+[Live Demo](https://codewithayesha-14.github.io/weather-app/)
+
+### 🌱 Currently Learning
+- Advanced JavaScript
+- Responsive Web Design
+- Software Testing
+
+### 🎯 My Goal
+To become a skilled software developer.
+
+Thanks for visiting my profile!
